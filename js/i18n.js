@@ -44,7 +44,7 @@
             "teamTitle": "Team Collaboration & Mentoring",
             "teamBody": "I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in smaller local teams. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.",
             "agenticTitle": "Agentic Coding",
-            "agenticBody": "Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. The tooling changes every few months, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
+            "agenticBody": "Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. Everything in this field moves very fast, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
         },
         "work": {
             "label": "Work",
@@ -141,7 +141,7 @@
             "teamTitle": "Teamarbeit & Mentoring",
             "teamBody": "Ich habe Entwickler als Mentor begleitet und Vorträge zu iOS-Themen gehalten. Ich habe in großen internationalen Teams mit Mono- und Multi-Repo-Setups gearbeitet und in kleineren lokalen Teams. Builds und Releases habe ich mit Xcode Cloud, Bitrise und Jenkins automatisiert.",
             "agenticTitle": "Agentic Coding",
-            "agenticBody": "Aktuell arbeite ich vor allem mit Claude Code. Multi-Agent-Setups, Skills und MCP-Server gehören zu meinem Alltag. Die Tools ändern sich alle paar Monate, deshalb teste ich laufend neue Modelle und Tools. Meine langjährige native iOS-Erfahrung hilft mir, den „Slop-Layer“ fernzuhalten und KI-generierten Code wartbar zu halten."
+            "agenticBody": "Aktuell arbeite ich vor allem mit Claude Code. Multi-Agent-Setups, Skills und MCP-Server gehören zu meinem Alltag. Hier entwickelt sich alles sehr schnell, deshalb teste ich laufend neue Modelle und Tools. Meine langjährige native iOS-Erfahrung hilft mir, den „Slop-Layer“ fernzuhalten und KI-generierten Code wartbar zu halten."
         },
         "work": {
             "label": "Beruf",

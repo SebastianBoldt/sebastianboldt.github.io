@@ -39,7 +39,7 @@
     "teamTitle": "Team Collaboration & Mentoring",
     "teamBody": "I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in smaller local teams. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.",
     "agenticTitle": "Agentic Coding",
-    "agenticBody": "Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. The tooling changes every few months, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
+    "agenticBody": "Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. Everything in this field moves very fast, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
   },
   "work": {
     "label": "Work",
