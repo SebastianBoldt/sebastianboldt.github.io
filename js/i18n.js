@@ -28,7 +28,7 @@
             "label": "Core Skills",
             "swift": "Swift & SwiftUI / Objective-C & UIKit",
             "apple": "Deep knowledge of the Apple ecosystem",
-            "pointFree": "Point-Free Ecosystem (TCA, SQLiteData, Sharing etc.)",
+            "pointFree": "Point-Free Ecosystem",
             "architecture": "Software Architecture",
             "uxui": "UX & UI",
             "agentic": "Agentic Coding"
@@ -40,11 +40,11 @@
             "architectureTitle": "Architecture & Modularity",
             "architectureBody": "I have worked with MVVM, VIPER and more traditional patterns. Today I mostly use The Composable Architecture (TCA) and the Point‑Free ecosystem, a Redux-style approach. With Swift Package Manager I draw clear boundaries between modules, so features stay reusable and easy to slice out. Whatever the pattern, I inject dependencies explicitly so the code stays testable and easy to change.",
             "frameworksTitle": "Framework Knowledge",
-            "frameworksBody": "I work with SwiftUI every day and have a lot of UIKit experience from large projects. I have also worked with AudioKit, StoreKit, CloudKit, WidgetKit, MapKit, Core Data and the iOS Accessibility APIs. When a legacy codebase needs maintaining or extending, I work in Objective-C too.",
+            "frameworksBody": "I work with SwiftUI every day and have a lot of UIKit experience from large projects. Over the years I have worked with most of the iOS frameworks at some point, from StoreKit, CloudKit and Core Data to WidgetKit, MapKit and the Accessibility APIs. When a legacy codebase needs maintaining or extending, I work in Objective-C too.",
             "teamTitle": "Team Collaboration & Mentoring",
             "teamBody": "I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in smaller local teams. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.",
             "agenticTitle": "Agentic Coding",
-            "agenticBody": "I use AI coding tools like Claude Code, Cursor and Codex, together with Skills and MCP servers, to develop faster. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
+            "agenticBody": "Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. The tooling changes every few months, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
         },
         "work": {
             "label": "Work",
@@ -83,7 +83,7 @@
         "blog": {
             "label": "Blog",
             "heading": "Articles on <span class=\"text-gradient\">iOS development.</span>",
-            "intro": "I haven't written new posts recently because I've been building apps instead.",
+            "intro": "I used to write blog posts to learn new things. Since LLMs took off, I have not written any new ones.",
             "more": "More:"
         },
         "cta": {
@@ -125,7 +125,7 @@
             "label": "Kernkompetenzen",
             "swift": "Swift & SwiftUI / Objective-C & UIKit",
             "apple": "Tiefes Wissen im Apple-Ökosystem",
-            "pointFree": "Point-Free Ecosystem (TCA, SQLiteData, Sharing etc.)",
+            "pointFree": "Point-Free Ecosystem",
             "architecture": "Software-Architektur",
             "uxui": "UX & UI",
             "agentic": "Agentic Coding"
@@ -137,11 +137,11 @@
             "architectureTitle": "Architektur & Modularität",
             "architectureBody": "Ich habe mit MVVM, VIPER und klassischeren Mustern gearbeitet. Heute nutze ich vor allem The Composable Architecture (TCA) und das Point‑Free-Ökosystem, also einen Redux-ähnlichen Ansatz. Mit dem Swift Package Manager ziehe ich klare Grenzen zwischen Modulen, damit Features wiederverwendbar bleiben und sich leicht herauslösen lassen. Unabhängig vom Muster injiziere ich Abhängigkeiten explizit, damit der Code testbar und leicht änderbar bleibt.",
             "frameworksTitle": "Framework-Kenntnisse",
-            "frameworksBody": "Ich arbeite täglich mit SwiftUI und habe viel Erfahrung mit UIKit aus großen Projekten. Außerdem habe ich mit AudioKit, StoreKit, CloudKit, WidgetKit, MapKit, Core Data und den iOS Accessibility APIs gearbeitet. Wenn eine Legacy-Codebasis gepflegt oder erweitert werden muss, arbeite ich auch in Objective-C.",
+            "frameworksBody": "Ich arbeite täglich mit SwiftUI und habe viel Erfahrung mit UIKit aus großen Projekten. Über die Jahre hatte ich mit den meisten iOS-Frameworks schon zu tun, von StoreKit, CloudKit und Core Data bis zu WidgetKit, MapKit und den Accessibility APIs. Wenn eine Legacy-Codebasis gepflegt oder erweitert werden muss, arbeite ich auch in Objective-C.",
             "teamTitle": "Teamarbeit & Mentoring",
             "teamBody": "Ich habe Entwickler als Mentor begleitet und Vorträge zu iOS-Themen gehalten. Ich habe in großen internationalen Teams mit Mono- und Multi-Repo-Setups gearbeitet und in kleineren lokalen Teams. Builds und Releases habe ich mit Xcode Cloud, Bitrise und Jenkins automatisiert.",
             "agenticTitle": "Agentic Coding",
-            "agenticBody": "Ich nutze KI-Coding-Tools wie Claude Code, Cursor und Codex zusammen mit Skills und MCP-Servern, um schneller zu entwickeln. Meine langjährige native iOS-Erfahrung hilft mir, den „Slop-Layer“ fernzuhalten und KI-generierten Code wartbar zu halten."
+            "agenticBody": "Aktuell arbeite ich vor allem mit Claude Code. Multi-Agent-Setups, Skills und MCP-Server gehören zu meinem Alltag. Die Tools ändern sich alle paar Monate, deshalb teste ich laufend neue Modelle und Tools. Meine langjährige native iOS-Erfahrung hilft mir, den „Slop-Layer“ fernzuhalten und KI-generierten Code wartbar zu halten."
         },
         "work": {
             "label": "Beruf",
@@ -180,7 +180,7 @@
         "blog": {
             "label": "Blog",
             "heading": "Artikel über <span class=\"text-gradient\">iOS-Entwicklung.</span>",
-            "intro": "Neue Beiträge habe ich in letzter Zeit nicht geschrieben, weil ich stattdessen Apps gebaut habe.",
+            "intro": "Früher habe ich Blogposts geschrieben, um Neues zu lernen. Seit es LLMs gibt, sind keine neuen mehr dazugekommen.",
             "more": "Mehr:"
         },
         "cta": {

@@ -23,7 +23,7 @@
     "label": "Core Skills",
     "swift": "Swift & SwiftUI / Objective-C & UIKit",
     "apple": "Deep knowledge of the Apple ecosystem",
-    "pointFree": "Point-Free Ecosystem (TCA, SQLiteData, Sharing etc.)",
+    "pointFree": "Point-Free Ecosystem",
     "architecture": "Software Architecture",
     "uxui": "UX & UI",
     "agentic": "Agentic Coding"
@@ -35,11 +35,11 @@
     "architectureTitle": "Architecture & Modularity",
     "architectureBody": "I have worked with MVVM, VIPER and more traditional patterns. Today I mostly use The Composable Architecture (TCA) and the Point‑Free ecosystem, a Redux-style approach. With Swift Package Manager I draw clear boundaries between modules, so features stay reusable and easy to slice out. Whatever the pattern, I inject dependencies explicitly so the code stays testable and easy to change.",
     "frameworksTitle": "Framework Knowledge",
-    "frameworksBody": "I work with SwiftUI every day and have a lot of UIKit experience from large projects. I have also worked with AudioKit, StoreKit, CloudKit, WidgetKit, MapKit, Core Data and the iOS Accessibility APIs. When a legacy codebase needs maintaining or extending, I work in Objective-C too.",
+    "frameworksBody": "I work with SwiftUI every day and have a lot of UIKit experience from large projects. Over the years I have worked with most of the iOS frameworks at some point, from StoreKit, CloudKit and Core Data to WidgetKit, MapKit and the Accessibility APIs. When a legacy codebase needs maintaining or extending, I work in Objective-C too.",
     "teamTitle": "Team Collaboration & Mentoring",
     "teamBody": "I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in smaller local teams. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.",
     "agenticTitle": "Agentic Coding",
-    "agenticBody": "I use AI coding tools like Claude Code, Cursor and Codex, together with Skills and MCP servers, to develop faster. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
+    "agenticBody": "Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. The tooling changes every few months, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
   },
   "work": {
     "label": "Work",
@@ -78,7 +78,7 @@
   "blog": {
     "label": "Blog",
     "heading": "Articles on <span class=\"text-gradient\">iOS development.</span>",
-    "intro": "I haven't written new posts recently because I've been building apps instead.",
+    "intro": "I used to write blog posts to learn new things. Since LLMs took off, I have not written any new ones.",
     "more": "More:"
   },
   "cta": {
