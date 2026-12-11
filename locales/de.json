@@ -63,6 +63,7 @@
     "intro": "HabitBe, Pianoo, Gio+ und mehr.",
     "habitbeTagline": "Der Habit Tracker für Minimalisten.",
     "active": "Aktiv",
+    "since": "seit",
     "habitbeDesc": "Ein einfacher wöchentlicher Habit Tracker ohne Zusatzfunktionen. Gebaut mit TCA, Core Data, CloudKit und SwiftUI.",
     "pianooTagline": "Akkorde. Tonleitern. Progressionen.",
     "pianooDesc": "Eine Musiktheorie-App für Akkorde, Tonleitern und Progressionen, gedacht fürs Songwriting und Üben.",
