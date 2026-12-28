@@ -384,7 +384,7 @@
                     <h3 class="text-lg font-semibold text-strong mb-1">Pianoo</h3>
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.pianooTagline">Chords. Scales. Progressions.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.pianooDesc">A music theory app for chords, scales and progressions, made for writing songs and practicing.</p>
-                    <a href="https://pianoo.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/pianoo-1.webp" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/pianoo-2.webp" width="454" height="966" loading="lazy" style="--n: 0" alt="Pianoo: chord library, chord progressions and the C minor scale"><img src="Images/apps/pianoo-3.webp" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
+                    <a href="https://pianoo.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/pianoo-1.webp" data-shot="Images/apps/pianoo-1" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/pianoo-2.webp" data-shot="Images/apps/pianoo-2" width="454" height="966" loading="lazy" style="--n: 0" alt="Pianoo: chord library, chord progressions and the C minor scale"><img src="Images/apps/pianoo-3.webp" data-shot="Images/apps/pianoo-3" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
                     <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 11/2025</span></span><a href="https://pianoo.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">pianoo.app →</a></div>
                 </div>
                 <div class="p-6 flex flex-col bg-ink reveal">
@@ -392,7 +392,7 @@
                     <h3 class="text-lg font-semibold text-strong mb-1">Gio+</h3>
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.gioTagline">Measure your range of motion.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.gioDesc">Gio+ uses the camera to measure how far your elbow, knee or shoulder bends and straightens, and shows how your range of motion changes over time. Built with TCA, SQLiteData, Vision, WidgetKit, App Intents and SwiftUI.</p>
-                    <a href="https://gioplus.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/gioplus-1.webp" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/gioplus-2.webp" width="454" height="966" loading="lazy" style="--n: 0" alt="Gio+: camera measurement, progress and achievements"><img src="Images/apps/gioplus-3.webp" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
+                    <a href="https://gioplus.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/gioplus-1.webp" data-shot="Images/apps/gioplus-1" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/gioplus-2.webp" data-shot="Images/apps/gioplus-2" width="454" height="966" loading="lazy" style="--n: 0" alt="Gio+: camera measurement, progress and achievements"><img src="Images/apps/gioplus-3.webp" data-shot="Images/apps/gioplus-3" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
                     <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 12/2026</span></span><a href="https://gioplus.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">gioplus.app →</a></div>
                 </div>
             </div>
@@ -644,8 +644,14 @@
     <script>
         // Theme switch: dark by default, the choice is remembered
         const themeMeta = document.querySelector('meta[name="theme-color"]');
+        // App screens that exist in both looks follow the theme: <name>.webp is dark, <name>-light.webp is light
         const syncThemeMeta = () => {
-            themeMeta.content = document.documentElement.classList.contains('dark') ? '#0B0C0E' : '#FFFFFF';
+            const dark = document.documentElement.classList.contains('dark');
+            themeMeta.content = dark ? '#0B0C0E' : '#FFFFFF';
+            document.querySelectorAll('img[data-shot]').forEach((img) => {
+                const src = img.dataset.shot + (dark ? '' : '-light') + '.webp';
+                if (img.getAttribute('src') !== src) img.setAttribute('src', src);
+            });
         };
         document.getElementById('theme-toggle').addEventListener('click', () => {
             const dark = document.documentElement.classList.toggle('dark');
