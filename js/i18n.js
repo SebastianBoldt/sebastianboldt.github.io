@@ -67,7 +67,6 @@
             "heading": "Apps I've built <span class=\"text-gradient\">in my spare time.</span>",
             "intro": "HabitBe, Pianoo, Gio+, and more.",
             "habitbeTagline": "The habit tracker for minimalists.",
-            "active": "Active",
             "since": "since",
             "habitbeDesc": "A simple weekly habit tracker without extra features. Built with TCA, Core Data, CloudKit and SwiftUI.",
             "pianooTagline": "Chords. Scales. Progressions.",
@@ -83,7 +82,6 @@
         "blog": {
             "label": "Blog",
             "heading": "Articles on <span class=\"text-gradient\">iOS development.</span>",
-            "intro": "I used to write blog posts to learn new things. Since LLMs took off, I have not written any new ones.",
             "more": "More:"
         },
         "cta": {
@@ -164,7 +162,6 @@
             "heading": "Apps, die ich <span class=\"text-gradient\">in meiner Freizeit</span> gebaut habe.",
             "intro": "HabitBe, Pianoo, Gio+ und mehr.",
             "habitbeTagline": "Der Habit Tracker für Minimalisten.",
-            "active": "Aktiv",
             "since": "seit",
             "habitbeDesc": "Ein einfacher wöchentlicher Habit Tracker ohne Zusatzfunktionen. Gebaut mit TCA, Core Data, CloudKit und SwiftUI.",
             "pianooTagline": "Akkorde. Tonleitern. Progressionen.",
@@ -180,7 +177,6 @@
         "blog": {
             "label": "Blog",
             "heading": "Artikel über <span class=\"text-gradient\">iOS-Entwicklung.</span>",
-            "intro": "Früher habe ich Blogposts geschrieben, um Neues zu lernen. Seit es LLMs gibt, sind keine neuen mehr dazugekommen.",
             "more": "Mehr:"
         },
         "cta": {

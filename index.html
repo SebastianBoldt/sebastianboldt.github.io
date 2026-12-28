@@ -207,6 +207,11 @@
             border: 1px solid var(--line-strong);
             color: rgb(var(--muted));
         }
+        /* Apple's badge artwork, unmodified: 40px high, clear space of a quarter of its height */
+        .store-badge { display: inline-block; flex: none; margin-right: 10px; transition: opacity 0.2s ease; }
+        .store-badge:hover { opacity: 0.82; }
+        .store-badge img { display: block; width: auto; height: 40px; }
+        html:not([lang="de"]) .store-badge img[lang="de"], html[lang="de"] .store-badge img[lang="en"] { display: none; }
         a.tag-style {
             color: rgb(var(--brand));
             border-color: rgb(var(--brand) / 0.4);
@@ -377,7 +382,7 @@
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.habitbeTagline">The habit tracker for minimalists.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.habitbeDesc">A simple weekly habit tracker without extra features. Built with TCA, Core Data, CloudKit and SwiftUI.</p>
                     <a href="https://habitbe.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/habitbe-1.webp" data-shot="Images/apps/habitbe-1" width="454" height="965" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/habitbe-2.webp" data-shot="Images/apps/habitbe-2" width="454" height="965" loading="lazy" style="--n: 0" alt="HabitBe: statistics of a habit, Home Screen widgets and the habit list"><img src="Images/apps/habitbe-3.webp" data-shot="Images/apps/habitbe-3" width="454" height="965" loading="lazy" style="--n: 1" alt=""></span></a>
-                    <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 10/2020</span></span><a href="https://habitbe.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">habitbe.app →</a></div>
+                    <div class="flex items-center justify-between gap-3"><a href="https://apps.apple.com/app/id1527811684" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download HabitBe on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="HabitBe im App Store laden"></a><span class="flex flex-col items-end gap-1 whitespace-nowrap"><a href="https://habitbe.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">habitbe.app →</a><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 10/2020</span></span></div>
                 </div>
                 <div class="p-6 flex flex-col bg-ink reveal">
                     <div class="lbl mb-4">B · Pianoo</div>
@@ -385,7 +390,7 @@
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.pianooTagline">Chords. Scales. Progressions.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.pianooDesc">A music theory app for chords, scales and progressions, made for writing songs and practicing.</p>
                     <a href="https://pianoo.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/pianoo-1.webp" data-shot="Images/apps/pianoo-1" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/pianoo-2.webp" data-shot="Images/apps/pianoo-2" width="454" height="966" loading="lazy" style="--n: 0" alt="Pianoo: chord library, chord progressions and the C minor scale"><img src="Images/apps/pianoo-3.webp" data-shot="Images/apps/pianoo-3" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
-                    <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 11/2025</span></span><a href="https://pianoo.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">pianoo.app →</a></div>
+                    <div class="flex items-center justify-between gap-3"><a href="https://apps.apple.com/app/id6476414349" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download Pianoo on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="Pianoo im App Store laden"></a><span class="flex flex-col items-end gap-1 whitespace-nowrap"><a href="https://pianoo.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">pianoo.app →</a><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 11/2025</span></span></div>
                 </div>
                 <div class="p-6 flex flex-col bg-ink reveal">
                     <div class="lbl mb-4">C · Gio+</div>
@@ -393,7 +398,7 @@
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.gioTagline">Measure your range of motion.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.gioDesc">Gio+ uses the camera to measure how far your elbow, knee or shoulder bends and straightens, and shows how your range of motion changes over time. Built with TCA, SQLiteData, Vision, WidgetKit, App Intents and SwiftUI.</p>
                     <a href="https://gioplus.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/gioplus-1.webp" data-shot="Images/apps/gioplus-1" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/gioplus-2.webp" data-shot="Images/apps/gioplus-2" width="454" height="966" loading="lazy" style="--n: 0" alt="Gio+: camera measurement, progress and achievements"><img src="Images/apps/gioplus-3.webp" data-shot="Images/apps/gioplus-3" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
-                    <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 12/2026</span></span><a href="https://gioplus.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">gioplus.app →</a></div>
+                    <div class="flex items-center justify-between gap-3"><a href="https://apps.apple.com/app/id6838293329" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download Gio+ on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="Gio+ im App Store laden"></a><span class="flex flex-col items-end gap-1 whitespace-nowrap"><a href="https://gioplus.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">gioplus.app →</a><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 12/2026</span></span></div>
                 </div>
             </div>
 
@@ -559,8 +564,7 @@
                 <span class="h-px flex-1 bg-line"></span>
             </div>
             <div class="max-w-2xl mb-12 reveal">
-                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-strong mb-5" data-i18n-html="blog.heading">Articles on <span class="text-gradient">iOS development.</span></h2>
-                <p class="text-muted text-lg leading-relaxed" data-i18n="blog.intro">I used to write blog posts to learn new things. Since LLMs took off, I have not written any new ones.</p>
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-strong" data-i18n-html="blog.heading">Articles on <span class="text-gradient">iOS development.</span></h2>
             </div>
             <div class="grid md:grid-cols-3 gap-px bg-line border border-line rounded-lg overflow-hidden mb-10">
                 <a href="https://medium.com/@sebastianbo/learn-and-master-%EF%B8%8F-the-basics-of-structured-concurrent-programming-in-swift-in-15-minutes-5fc700b0a77c" target="_blank" class="reveal block p-6 bg-ink group">

@@ -62,7 +62,6 @@
     "heading": "Apps I've built <span class=\"text-gradient\">in my spare time.</span>",
     "intro": "HabitBe, Pianoo, Gio+, and more.",
     "habitbeTagline": "The habit tracker for minimalists.",
-    "active": "Active",
     "since": "since",
     "habitbeDesc": "A simple weekly habit tracker without extra features. Built with TCA, Core Data, CloudKit and SwiftUI.",
     "pianooTagline": "Chords. Scales. Progressions.",
@@ -78,7 +77,6 @@
   "blog": {
     "label": "Blog",
     "heading": "Articles on <span class=\"text-gradient\">iOS development.</span>",
-    "intro": "I used to write blog posts to learn new things. Since LLMs took off, I have not written any new ones.",
     "more": "More:"
   },
   "cta": {
