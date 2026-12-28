@@ -207,10 +207,10 @@
             border: 1px solid var(--line-strong);
             color: rgb(var(--muted));
         }
-        /* Apple's badge artwork, unmodified: 40px high, clear space of a quarter of its height */
-        .store-badge { display: inline-block; flex: none; margin-right: 10px; transition: opacity 0.2s ease; }
+        /* Apple's badge artwork, unmodified. 32px high on request, below Apple's 40px minimum. Clear space: a quarter of the height */
+        .store-badge { display: inline-block; flex: none; margin-top: 4px; transition: opacity 0.2s ease; }
         .store-badge:hover { opacity: 0.82; }
-        .store-badge img { display: block; width: auto; height: 40px; }
+        .store-badge img { display: block; width: auto; height: 32px; }
         html:not([lang="de"]) .store-badge img[lang="de"], html[lang="de"] .store-badge img[lang="en"] { display: none; }
         a.tag-style {
             color: rgb(var(--brand));
@@ -378,27 +378,42 @@
             <div class="grid md:grid-cols-3 auto-rows-fr gap-px bg-line border border-line rounded-lg overflow-hidden">
                 <div class="p-6 flex flex-col bg-ink reveal">
                     <div class="lbl mb-4 flex justify-between"><span>A · HabitBe</span><span class="text-star">★ 4.7 · 351</span></div>
-                    <h3 class="text-lg font-semibold text-strong mb-1">HabitBe</h3>
-                    <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.habitbeTagline">The habit tracker for minimalists.</p>
+                    <div class="flex items-start justify-between gap-3 mb-3">
+                        <div>
+                            <h3 class="text-lg font-semibold text-strong mb-1">HabitBe</h3>
+                            <p class="text-brand text-sm font-medium" data-i18n="projects.habitbeTagline">The habit tracker for minimalists.</p>
+                        </div>
+                        <a href="https://apps.apple.com/app/id1527811684" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download HabitBe on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="HabitBe im App Store laden"></a>
+                    </div>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.habitbeDesc">A simple weekly habit tracker without extra features. Built with TCA, Core Data, CloudKit and SwiftUI.</p>
                     <a href="https://habitbe.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/habitbe-1.webp" data-shot="Images/apps/habitbe-1" width="454" height="965" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/habitbe-2.webp" data-shot="Images/apps/habitbe-2" width="454" height="965" loading="lazy" style="--n: 0" alt="HabitBe: statistics of a habit, Home Screen widgets and the habit list"><img src="Images/apps/habitbe-3.webp" data-shot="Images/apps/habitbe-3" width="454" height="965" loading="lazy" style="--n: 1" alt=""></span></a>
-                    <div class="flex items-center justify-between gap-3"><a href="https://apps.apple.com/app/id1527811684" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download HabitBe on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="HabitBe im App Store laden"></a><span class="flex flex-col items-end gap-1 whitespace-nowrap"><a href="https://habitbe.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">habitbe.app →</a><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 10/2020</span></span></div>
+                    <div class="flex items-center justify-between gap-3"><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 10/2020</span><a href="https://habitbe.app" target="_blank" class="inline-flex items-center gap-1.5 font-mono text-xs text-brand hover:underline whitespace-nowrap"><i class="ph ph-globe text-sm leading-none relative top-px" aria-hidden="true"></i>habitbe.app →</a></div>
                 </div>
                 <div class="p-6 flex flex-col bg-ink reveal">
                     <div class="lbl mb-4">B · Pianoo</div>
-                    <h3 class="text-lg font-semibold text-strong mb-1">Pianoo</h3>
-                    <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.pianooTagline">Chords. Scales. Progressions.</p>
+                    <div class="flex items-start justify-between gap-3 mb-3">
+                        <div>
+                            <h3 class="text-lg font-semibold text-strong mb-1">Pianoo</h3>
+                            <p class="text-brand text-sm font-medium" data-i18n="projects.pianooTagline">Chords. Scales. Progressions.</p>
+                        </div>
+                        <a href="https://apps.apple.com/app/id6476414349" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download Pianoo on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="Pianoo im App Store laden"></a>
+                    </div>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.pianooDesc">A music theory app for chords, scales and progressions, made for writing songs and practicing.</p>
                     <a href="https://pianoo.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/pianoo-1.webp" data-shot="Images/apps/pianoo-1" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/pianoo-2.webp" data-shot="Images/apps/pianoo-2" width="454" height="966" loading="lazy" style="--n: 0" alt="Pianoo: chord library, chord progressions and the C minor scale"><img src="Images/apps/pianoo-3.webp" data-shot="Images/apps/pianoo-3" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
-                    <div class="flex items-center justify-between gap-3"><a href="https://apps.apple.com/app/id6476414349" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download Pianoo on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="Pianoo im App Store laden"></a><span class="flex flex-col items-end gap-1 whitespace-nowrap"><a href="https://pianoo.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">pianoo.app →</a><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 11/2025</span></span></div>
+                    <div class="flex items-center justify-between gap-3"><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 11/2025</span><a href="https://pianoo.app" target="_blank" class="inline-flex items-center gap-1.5 font-mono text-xs text-brand hover:underline whitespace-nowrap"><i class="ph ph-globe text-sm leading-none relative top-px" aria-hidden="true"></i>pianoo.app →</a></div>
                 </div>
                 <div class="p-6 flex flex-col bg-ink reveal">
                     <div class="lbl mb-4">C · Gio+</div>
-                    <h3 class="text-lg font-semibold text-strong mb-1">Gio+</h3>
-                    <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.gioTagline">Measure your range of motion.</p>
+                    <div class="flex items-start justify-between gap-3 mb-3">
+                        <div>
+                            <h3 class="text-lg font-semibold text-strong mb-1">Gio+</h3>
+                            <p class="text-brand text-sm font-medium" data-i18n="projects.gioTagline">Measure your range of motion.</p>
+                        </div>
+                        <a href="https://apps.apple.com/app/id6838293329" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download Gio+ on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="Gio+ im App Store laden"></a>
+                    </div>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.gioDesc">Gio+ uses the camera to measure how far your elbow, knee or shoulder bends and straightens, and shows how your range of motion changes over time. Built with TCA, SQLiteData, Vision, WidgetKit, App Intents and SwiftUI.</p>
                     <a href="https://gioplus.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/gioplus-1.webp" data-shot="Images/apps/gioplus-1" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/gioplus-2.webp" data-shot="Images/apps/gioplus-2" width="454" height="966" loading="lazy" style="--n: 0" alt="Gio+: camera measurement, progress and achievements"><img src="Images/apps/gioplus-3.webp" data-shot="Images/apps/gioplus-3" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
-                    <div class="flex items-center justify-between gap-3"><a href="https://apps.apple.com/app/id6838293329" target="_blank" rel="noopener" class="store-badge"><img src="Images/badges/app-store-en.svg" lang="en" width="120" height="40" alt="Download Gio+ on the App Store"><img src="Images/badges/app-store-de.svg" lang="de" width="120" height="40" alt="Gio+ im App Store laden"></a><span class="flex flex-col items-end gap-1 whitespace-nowrap"><a href="https://gioplus.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">gioplus.app →</a><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 12/2026</span></span></div>
+                    <div class="flex items-center justify-between gap-3"><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 12/2026</span><a href="https://gioplus.app" target="_blank" class="inline-flex items-center gap-1.5 font-mono text-xs text-brand hover:underline whitespace-nowrap"><i class="ph ph-globe text-sm leading-none relative top-px" aria-hidden="true"></i>gioplus.app →</a></div>
                 </div>
             </div>
 
