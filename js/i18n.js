@@ -38,13 +38,13 @@
             "heading": "Clean architecture, modular design, <span class=\"text-gradient\">maintainability.</span>",
             "intro": "I build iOS apps with a focus on these principles.",
             "architectureTitle": "Architecture & Modularity",
-            "architectureBody": "I have worked with MVVM, VIPER and more traditional patterns. Today I mostly use The Composable Architecture (TCA) and the Point‑Free ecosystem, a Redux-style approach. With Swift Package Manager I draw clear boundaries between modules, so features stay reusable and easy to slice out. Whatever the pattern, I inject dependencies explicitly so the code stays testable and easy to change.",
+            "architectureBody": "I used to work with MVVM and VIPER; today I mostly use The Composable Architecture (TCA) and the Point‑Free ecosystem. I split features into their own modules with Swift Package Manager and inject dependencies explicitly. That keeps the code testable and easy to change.",
             "frameworksTitle": "Framework Knowledge",
-            "frameworksBody": "I work with SwiftUI every day and have a lot of UIKit experience from large projects. Over the years I have worked with most of the iOS frameworks at some point, from StoreKit, CloudKit and Core Data to WidgetKit, MapKit and the Accessibility APIs. When a legacy codebase needs maintaining or extending, I work in Objective-C too.",
+            "frameworksBody": "I use SwiftUI every day and know UIKit from large projects. I have also worked with most iOS frameworks, from StoreKit, CloudKit and Core Data to WidgetKit, MapKit and the Accessibility APIs. For legacy code I work in Objective-C too.",
             "teamTitle": "Team Collaboration & Mentoring",
-            "teamBody": "I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in smaller local teams. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.",
+            "teamBody": "I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in small local ones. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.",
             "agenticTitle": "Agentic Coding",
-            "agenticBody": "Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. Everything in this field moves very fast, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the \"slop layer\" out and keep AI-generated code maintainable."
+            "agenticBody": "I work mostly in Claude Code; multi-agent setups, Skills and MCP servers are part of my daily work. Things change fast here, so I keep testing new models and tools. My native iOS experience helps me keep the \"slop layer\" out and AI-generated code maintainable."
         },
         "work": {
             "label": "Work",
@@ -135,13 +135,13 @@
             "heading": "Saubere Architektur, modulares Design, <span class=\"text-gradient\">Wartbarkeit.</span>",
             "intro": "Nach diesen Prinzipien entwickle ich iOS-Apps.",
             "architectureTitle": "Architektur & Modularität",
-            "architectureBody": "Ich habe mit MVVM, VIPER und klassischeren Mustern gearbeitet. Heute nutze ich vor allem The Composable Architecture (TCA) und das Point‑Free-Ökosystem, also einen Redux-ähnlichen Ansatz. Mit dem Swift Package Manager ziehe ich klare Grenzen zwischen Modulen, damit Features wiederverwendbar bleiben und sich leicht herauslösen lassen. Unabhängig vom Muster injiziere ich Abhängigkeiten explizit, damit der Code testbar und leicht änderbar bleibt.",
+            "architectureBody": "Früher habe ich mit MVVM und VIPER gearbeitet, heute meist mit The Composable Architecture (TCA) und dem Point‑Free-Ökosystem. Features trenne ich mit dem Swift Package Manager in eigene Module, Abhängigkeiten injiziere ich explizit. So bleibt der Code testbar und leicht zu ändern.",
             "frameworksTitle": "Framework-Kenntnisse",
-            "frameworksBody": "Ich arbeite täglich mit SwiftUI und habe viel Erfahrung mit UIKit aus großen Projekten. Über die Jahre hatte ich mit den meisten iOS-Frameworks schon zu tun, von StoreKit, CloudKit und Core Data bis zu WidgetKit, MapKit und den Accessibility APIs. Wenn eine Legacy-Codebasis gepflegt oder erweitert werden muss, arbeite ich auch in Objective-C.",
+            "frameworksBody": "SwiftUI nutze ich täglich, UIKit kenne ich aus großen Projekten. Dazu kommen die meisten iOS-Frameworks, von StoreKit, CloudKit und Core Data bis zu WidgetKit, MapKit und den Accessibility APIs. Für Legacy-Code arbeite ich auch in Objective-C.",
             "teamTitle": "Teamarbeit & Mentoring",
-            "teamBody": "Ich habe Entwickler als Mentor begleitet und Vorträge zu iOS-Themen gehalten. Ich habe in großen internationalen Teams mit Mono- und Multi-Repo-Setups gearbeitet und in kleineren lokalen Teams. Builds und Releases habe ich mit Xcode Cloud, Bitrise und Jenkins automatisiert.",
+            "teamBody": "Ich habe Entwickler als Mentor begleitet und Vorträge zu iOS-Themen gehalten. Gearbeitet habe ich in großen internationalen Teams mit Mono- und Multi-Repo-Setups und in kleinen lokalen. Builds und Releases habe ich mit Xcode Cloud, Bitrise und Jenkins automatisiert.",
             "agenticTitle": "Agentic Coding",
-            "agenticBody": "Aktuell arbeite ich vor allem mit Claude Code. Multi-Agent-Setups, Skills und MCP-Server gehören zu meinem Alltag. Hier entwickelt sich alles sehr schnell, deshalb teste ich laufend neue Modelle und Tools. Meine langjährige native iOS-Erfahrung hilft mir, den „Slop-Layer“ fernzuhalten und KI-generierten Code wartbar zu halten."
+            "agenticBody": "Ich arbeite vor allem mit Claude Code; Multi-Agent-Setups, Skills und MCP-Server gehören zu meinem Alltag. Weil sich hier alles schnell ändert, teste ich laufend neue Modelle und Tools. Meine native iOS-Erfahrung hilft mir, den „Slop-Layer“ fernzuhalten und KI-generierten Code wartbar zu halten."
         },
         "work": {
             "label": "Beruf",

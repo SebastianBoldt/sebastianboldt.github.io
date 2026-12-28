@@ -215,19 +215,31 @@
             background: rgb(var(--brand) / 0.08);
         }
 
+        /* App screens: three phones side by side, leaning the same way and stepping down to the right.
+           They are larger than the frame on purpose, so the frame cuts the outer corners. */
         .shot-frame {
+            position: relative;
+            display: block;
             overflow: hidden;
             border-radius: 8px;
-        }
-        .shot-frame img {
-            display: block;
-            width: 100%;
             aspect-ratio: 4 / 3;
-            object-fit: cover;
+        }
+        .shot-frame .shots {
+            position: absolute;
+            inset: 0;
             transition: transform 0.4s ease;
         }
-        a.shot-frame:hover img {
-            transform: scale(1.02);
+        .shot-frame img {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 42%;
+            height: auto;
+            transform: translate(-50%, -50%) rotate(22deg) translateX(calc(var(--n) * 104%));
+            filter: drop-shadow(0 10px 18px rgb(0 0 0 / 0.28));
+        }
+        a.shot-frame:hover .shots {
+            transform: scale(1.03);
         }
 
         /* Sections fade in once */
@@ -296,6 +308,13 @@
                     <span data-i18n="hero.eyebrow">iOS Engineer since 2012</span>
                 </p>
                 <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-strong leading-[1.08] mb-6" data-i18n-html="hero.title">Mobile Application Engineer<br /><span class="text-gradient">from Hamburg.</span></h1>
+                <!-- On phones the picture stands right below the headline; from lg up it is the right column -->
+                <figure class="lg:hidden max-w-[280px] mx-auto mb-8">
+                    <div class="border border-line rounded-lg p-2 bg-ink">
+                        <img src="Images/memoji.JPG" alt="Sebastian Boldt" class="w-full aspect-square object-cover rounded-md">
+                    </div>
+                    <figcaption class="lbl mt-3 flex justify-between"><span>Sebastian Boldt</span><span>Hamburg</span></figcaption>
+                </figure>
                 <p class="text-lg text-muted mb-8 max-w-xl leading-relaxed" data-i18n="hero.bio">I have been building native iOS apps for more than 10 years. I have shipped several apps and contributed to multiple open source projects. I work on every step of development, from the idea and prototyping through UX, UI and accessibility to implementation, continuous integration and deployment.</p>
                 <div class="flex flex-col sm:flex-row sm:items-center gap-5">
                     <a href="mailto:self.dealloc@icloud.com" class="btn px-6 py-3.5">
@@ -312,7 +331,7 @@
                 </div>
                 <p class="mt-6 font-mono text-xs text-dim" data-i18n="hero.tagline">Design · Code · Tooling</p>
             </div>
-            <div class="lg:col-span-5 reveal">
+            <div class="hidden lg:block lg:col-span-5 reveal">
                 <figure class="max-w-[320px] mx-auto">
                     <div class="border border-line rounded-lg p-2 bg-ink">
                         <img src="Images/memoji.JPG" alt="Sebastian Boldt" class="w-full aspect-square object-cover rounded-md">
@@ -357,7 +376,7 @@
                     <h3 class="text-lg font-semibold text-strong mb-1">HabitBe</h3>
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.habitbeTagline">The habit tracker for minimalists.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.habitbeDesc">A simple weekly habit tracker without extra features. Built with TCA, Core Data, CloudKit and SwiftUI.</p>
-                    <a href="https://habitbe.app" target="_blank" class="shot-frame mb-4"><img src="Images/HabitBePreview.png" alt="HabitBe App"></a>
+                    <a href="https://habitbe.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/habitbe-1.webp" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/habitbe-2.webp" width="454" height="966" loading="lazy" style="--n: 0" alt="Three screens of the HabitBe app"><img src="Images/apps/habitbe-3.webp" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
                     <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 10/2020</span></span><a href="https://habitbe.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">habitbe.app →</a></div>
                 </div>
                 <div class="p-6 flex flex-col bg-ink reveal">
@@ -365,7 +384,7 @@
                     <h3 class="text-lg font-semibold text-strong mb-1">Pianoo</h3>
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.pianooTagline">Chords. Scales. Progressions.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.pianooDesc">A music theory app for chords, scales and progressions, made for writing songs and practicing.</p>
-                    <a href="https://pianoo.app" target="_blank" class="shot-frame mb-4"><img src="Images/PianooPreview.png" alt="Pianoo App"></a>
+                    <a href="https://pianoo.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/pianoo-1.webp" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/pianoo-2.webp" width="454" height="966" loading="lazy" style="--n: 0" alt="Pianoo: chord library, chord progressions and the C minor scale"><img src="Images/apps/pianoo-3.webp" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
                     <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 11/2025</span></span><a href="https://pianoo.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">pianoo.app →</a></div>
                 </div>
                 <div class="p-6 flex flex-col bg-ink reveal">
@@ -373,7 +392,7 @@
                     <h3 class="text-lg font-semibold text-strong mb-1">Gio+</h3>
                     <p class="text-brand text-sm font-medium mb-3" data-i18n="projects.gioTagline">Measure your range of motion.</p>
                     <p class="text-muted text-sm leading-relaxed mb-5 flex-grow" data-i18n="projects.gioDesc">Gio+ uses the camera to measure how far your elbow, knee or shoulder bends and straightens, and shows how your range of motion changes over time. Built with TCA, SQLiteData, Vision, WidgetKit, App Intents and SwiftUI.</p>
-                    <a href="https://gioplus.app" target="_blank" class="shot-frame mb-4"><img src="Images/GioPlusPreview.png" alt="Gio+ App"></a>
+                    <a href="https://gioplus.app" target="_blank" class="shot-frame mb-4"><span class="shots"><img src="Images/apps/gioplus-1.webp" width="454" height="966" loading="lazy" style="--n: -1" alt=""><img src="Images/apps/gioplus-2.webp" width="454" height="966" loading="lazy" style="--n: 0" alt="Gio+: camera measurement, progress and achievements"><img src="Images/apps/gioplus-3.webp" width="454" height="966" loading="lazy" style="--n: 1" alt=""></span></a>
                     <div class="flex items-center justify-between gap-3"><span class="flex items-center gap-2 whitespace-nowrap"><span class="tag-style" data-i18n="projects.active">Active</span><span class="font-mono text-xs text-muted"><span data-i18n="projects.since">since</span> 12/2026</span></span><a href="https://gioplus.app" target="_blank" class="font-mono text-xs text-brand hover:underline whitespace-nowrap">gioplus.app →</a></div>
                 </div>
             </div>
@@ -424,25 +443,25 @@
                 <div class="p-6 md:p-8 bg-ink reveal">
                     <div class="flex items-center gap-3 mb-4"><i class="ph ph-strategy text-xl text-brand"></i><span class="lbl">A</span></div>
                     <h3 class="text-lg font-semibold text-strong mb-3" data-i18n="expertise.architectureTitle">Architecture & Modularity</h3>
-                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.architectureBody">I have worked with MVVM, VIPER and more traditional patterns. Today I mostly use The Composable Architecture (TCA) and the Point‑Free ecosystem, a Redux-style approach. With Swift Package Manager I draw clear boundaries between modules, so features stay reusable and easy to slice out. Whatever the pattern, I inject dependencies explicitly so the code stays testable and easy to change.</p>
+                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.architectureBody">I used to work with MVVM and VIPER; today I mostly use The Composable Architecture (TCA) and the Point‑Free ecosystem. I split features into their own modules with Swift Package Manager and inject dependencies explicitly. That keeps the code testable and easy to change.</p>
                     <div class="flex flex-wrap gap-2"><span class="tag-style">TCA</span><span class="tag-style">SPM</span><span class="tag-style">MVVM</span><span class="tag-style">MVC</span><span class="tag-style">VIPER</span><span class="tag-style">Clean Architecture</span></div>
                 </div>
                 <div class="p-6 md:p-8 bg-ink reveal">
                     <div class="flex items-center gap-3 mb-4"><i class="ph ph-device-mobile text-xl text-brand"></i><span class="lbl">B</span></div>
                     <h3 class="text-lg font-semibold text-strong mb-3" data-i18n="expertise.frameworksTitle">Framework Knowledge</h3>
-                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.frameworksBody">I work with SwiftUI every day and have a lot of UIKit experience from large projects. Over the years I have worked with most of the iOS frameworks at some point, from StoreKit, CloudKit and Core Data to WidgetKit, MapKit and the Accessibility APIs. When a legacy codebase needs maintaining or extending, I work in Objective-C too.</p>
+                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.frameworksBody">I use SwiftUI every day and know UIKit from large projects. I have also worked with most iOS frameworks, from StoreKit, CloudKit and Core Data to WidgetKit, MapKit and the Accessibility APIs. For legacy code I work in Objective-C too.</p>
                     <div class="flex flex-wrap gap-2"><span class="tag-style">Swift</span><span class="tag-style">SwiftUI</span><span class="tag-style">UIKit</span><span class="tag-style">Objective-C</span></div>
                 </div>
                 <div class="p-6 md:p-8 bg-ink reveal">
                     <div class="flex items-center gap-3 mb-4"><i class="ph ph-users text-xl text-brand"></i><span class="lbl">C</span></div>
                     <h3 class="text-lg font-semibold text-strong mb-3" data-i18n="expertise.teamTitle">Team Collaboration & Mentoring</h3>
-                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.teamBody">I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in smaller local teams. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.</p>
+                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.teamBody">I have mentored developers and given talks on iOS topics. I have worked in large international teams with mono-repo and multi-repo setups, and in small local ones. I have automated builds and releases with Xcode Cloud, Bitrise and Jenkins.</p>
                     <div class="flex flex-wrap gap-2"><span class="tag-style">CI/CD</span><span class="tag-style">Xcode Cloud</span><span class="tag-style">Bitrise</span><span class="tag-style">Jira & Scrum</span></div>
                 </div>
                 <div class="p-6 md:p-8 bg-ink reveal">
                     <div class="flex items-center gap-3 mb-4"><i class="ph ph-robot text-xl text-brand"></i><span class="lbl">D</span></div>
                     <h3 class="text-lg font-semibold text-strong mb-3" data-i18n="expertise.agenticTitle">Agentic Coding</h3>
-                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.agenticBody">Right now I work mostly in Claude Code. Multi-agent setups, Skills and MCP servers are part of my daily work. Everything in this field moves very fast, so I keep testing new models and tools as they come out. My years of native iOS experience help me keep the "slop layer" out and keep AI-generated code maintainable.</p>
+                    <p class="text-muted text-sm leading-relaxed mb-5" data-i18n="expertise.agenticBody">I work mostly in Claude Code; multi-agent setups, Skills and MCP servers are part of my daily work. Things change fast here, so I keep testing new models and tools. My native iOS experience helps me keep the "slop layer" out and AI-generated code maintainable.</p>
                     <div class="flex flex-wrap gap-2"><span class="tag-style">Claude Code</span><span class="tag-style">Cursor</span><span class="tag-style">Codex</span><span class="tag-style">Skills</span><span class="tag-style">MCP</span></div>
                 </div>
             </div>
